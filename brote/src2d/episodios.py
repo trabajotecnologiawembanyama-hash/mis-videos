@@ -405,6 +405,9 @@ if os.path.exists(os.path.join(os.path.dirname(__file__), "episodios_c.py")):
 if os.path.exists(os.path.join(os.path.dirname(__file__), "episodios_d.py")):
     from episodios_d import ep11
     EPISODES.update(ep11=ep11)
+if os.path.exists(os.path.join(os.path.dirname(__file__), "episodios_e.py")):
+    from episodios_e import ep12
+    EPISODES.update(ep12=ep12)
 
 
 # ===================================================================== render

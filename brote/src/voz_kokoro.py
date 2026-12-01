@@ -185,6 +185,23 @@ GUION = {
   ("2A: acepta el préstamo. 2B: le pide a Vale que grabe un video de la panadería.", "Dos A: acepta el préstamo. Dos B: le pide a Vale que grabe un video de la panadería.", "nervioso"),
   ("Comenta 1A o 1B, y 2A o 2B. Si nadie vota, gana la A.", "¡Comenta uno A o uno B, y dos A o dos B! Si nadie vota, gana la A.", "emocion"),
  ],
+ "ep12": [
+  ("¡Ganaron 1A y 2A!", "¡Ganaron uno A y dos A!", "emocion"),
+  ("Mateo vendió pan en la puerta del colegio: treinta mil pesos, pero quedó agotado.", "Mateo vendió pan en la puerta del colegio: ¡treinta mil pesos! Pero quedó agotado.", "alegre"),
+  ("Y aceptó los cien mil pesos del tío Lucho.", None, "nervioso"),
+  ("Ahora tiene ciento treinta mil y un secreto que no puede contarle a su abuela.", "Ahora tiene ciento treinta mil... y un secreto que no puede contarle a su abuela.", "misterio"),
+  ("Cuatro de la mañana.", None, "serio"),
+  ("Mateo y la abuela Rosa hornean doscientos panes.", None, "calido"),
+  ("De pronto, huele a quemado.", "De pronto... huele a quemado.", "impacto"),
+  ("Una bandeja entera, negra.", None, "triste"),
+  ("Pero la abuela se ríe: «Así aprendemos».", "Pero la abuela se ríe: ¡Así aprendemos!", "alegre"),
+  ("Primera decisión: ¿qué pan venden hoy?", None, "emocion"),
+  ("1A: la marraqueta clásica. Segura, pero gana menos.", "Uno A: la marraqueta clásica. Segura, pero gana menos.", "calido"),
+  ("1B: pan con merkén. Gana casi el doble, pero agota a Mateo.", "Uno B: pan con merkén. ¡Gana casi el doble! Pero agota a Mateo.", "alegre"),
+  ("Segunda decisión: ya son las tres de la mañana.", "Segunda decisión... ya son las tres de la mañana.", "misterio"),
+  ("2A: dormir cinco horas. 2B: seguir amasando para un pedido de mañana.", "Dos A: dormir cinco horas. Dos B: seguir amasando para un pedido de mañana.", "nervioso"),
+  ("Comenta 1A o 1B, y 2A o 2B. Si nadie vota, gana la A.", "¡Comenta uno A o uno B, y dos A o dos B! Si nadie vota, gana la A.", "emocion"),
+ ],
 }
 
 k = Kokoro(f"{KOK}/kokoro-v1.0.onnx", f"{KOK}/voices-v1.0.bin")
