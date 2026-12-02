@@ -62,13 +62,13 @@ def zzz(cv, x, y, T):
         text_center(cv, "z", x + ph * 60, y - ph * 140, 34 + 26 * ph, (240, 240, 255), (20, 20, 40), 0.06, a=1 - ph, shadow_=False)
 
 
-def resultado(cv, lt, d, T, ganadoras):
+def resultado(cv, lt, d, T, ganadoras, sub="¡TÚ DECIDISTE!"):
     """Primeros segundos: resultado del voto de ayer (sin animación de entrada para que el primer fotograma ya lo muestre)."""
     cv.save(); Cam(675, 1500, 1.15).apply(cv); draw_bg(cv, "espiga_calle"); cv.restore()
     cv.drawRect(XYWH(0, 0, W, H), fill((10, 10, 18), 0.6))
     cv.drawRRect(skia.RRect.MakeRectXY(XYWH(60, 390, W - 120, 120), 24, 24), fill(AMA))
     text_center(cv, "RESULTADO DEL VOTO", W / 2, 426, 36, (40, 30, 10), None, shadow_=False)
-    text_center(cv, "¡TÚ DECIDISTE!", W / 2, 474, 50, (20, 20, 24), None, shadow_=False)
+    text_center(cv, sub, W / 2, 474, 50, (20, 20, 24), None, shadow_=False)
     for i, (k, t1, t2) in enumerate(ganadoras):
         ty = 560 + i * 330
         cv.drawRRect(skia.RRect.MakeRectXY(XYWH(56, ty + 8, W - 112, 290), 30, 30), fill((0, 0, 0), 0.4, blur=14))

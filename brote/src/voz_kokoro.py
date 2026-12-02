@@ -202,6 +202,22 @@ GUION = {
   ("2A: dormir cinco horas. 2B: seguir amasando para un pedido de mañana.", "Dos A: dormir cinco horas. Dos B: seguir amasando para un pedido de mañana.", "nervioso"),
   ("Comenta 1A o 1B, y 2A o 2B. Si nadie vota, gana la A.", "¡Comenta uno A o uno B, y dos A o dos B! Si nadie vota, gana la A.", "emocion"),
  ],
+ "ep13": [
+  ("¡Ganaron 1A y 2A!", "¡Ganaron uno A y dos A!", "emocion"),
+  ("Marraquetas clásicas, perfectas: cuarenta mil pesos más.", "Marraquetas clásicas... ¡perfectas! Cuarenta mil pesos más.", "alegre"),
+  ("Y Mateo durmió cinco horas sobre un saco de harina. Energía al máximo.", "Y Mateo durmió cinco horas... sobre un saco de harina. ¡Energía al máximo!", "calido"),
+  ("Pero entonces, Vale, su compañera del colegio, sube un video de la panadería.", "Pero entonces... Vale, su compañera del colegio, sube un video de la panadería.", "misterio"),
+  ("Cuarenta vistas. Mil. ¡Ocho mil en una hora!", "Cuarenta vistas... mil... ¡ocho mil en una hora!", "emocion"),
+  ("Y suena el teléfono. Y otra vez. Y otra vez.", "Y suena el teléfono... y otra vez... ¡y otra vez!", "nervioso"),
+  ("¡Doce pedidos!", None, "impacto"),
+  ("La abuela Rosa no lo puede creer.", None, "calido"),
+  ("Primera decisión: ¿cuántos pedidos aceptan?", None, "emocion"),
+  ("1A: aceptar los doce. Más plata, pero mucho cansancio.", "Uno A: aceptar los doce. Más plata... pero mucho cansancio.", "nervioso"),
+  ("1B: solo seis, pero perfectos. Gana menos, y la gente confía más.", "Uno B: solo seis, pero perfectos. Gana menos... y la gente confía más.", "calido"),
+  ("Segunda decisión: el video ya va en veinte mil.", "Segunda decisión... ¡el video ya va en veinte mil!", "misterio"),
+  ("2A: llamar al diario del barrio. 2B: pagarle a Vale para que ayude.", "Dos A: llamar al diario del barrio. Dos B: pagarle a Vale para que ayude.", "alegre"),
+  ("Comenta 1A o 1B, y 2A o 2B. Si nadie vota, gana la A.", "¡Comenta uno A o uno B, y dos A o dos B! Si nadie vota, gana la A.", "emocion"),
+ ],
 }
 
 k = Kokoro(f"{KOK}/kokoro-v1.0.onnx", f"{KOK}/voices-v1.0.bin")
