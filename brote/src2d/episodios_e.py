@@ -74,7 +74,7 @@ def resultado(cv, lt, d, T, ganadoras, sub="¡TÚ DECIDISTE!"):
         cv.drawRRect(skia.RRect.MakeRectXY(XYWH(56, ty + 8, W - 112, 290), 30, 30), fill((0, 0, 0), 0.4, blur=14))
         cv.drawRRect(skia.RRect.MakeRectXY(XYWH(50, ty, W - 100, 290), 30, 30), fill((250, 248, 242)))
         cv.drawRRect(skia.RRect.MakeRectXY(XYWH(50, ty, W - 100, 290), 30, 30), stroke(GREEN, 8))
-        kc = (40, 110, 220)
+        kc = (40, 110, 220) if k.endswith("A") else (220, 70, 60)
         cv.drawRRect(skia.RRect.MakeRectXY(XYWH(90, ty + 50, 200, 190), 30, 30), fill(kc))
         text_center(cv, k, 190, ty + 140, 104, (255, 255, 255), None, shadow_=False)
         f = skia.Font(typeface("Inter-Black"), 50)

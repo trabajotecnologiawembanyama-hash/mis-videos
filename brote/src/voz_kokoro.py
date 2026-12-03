@@ -218,6 +218,22 @@ GUION = {
   ("2A: llamar al diario del barrio. 2B: pagarle a Vale para que ayude.", "Dos A: llamar al diario del barrio. Dos B: pagarle a Vale para que ayude.", "alegre"),
   ("Comenta 1A o 1B, y 2A o 2B. Si nadie vota, gana la A.", "¡Comenta uno A o uno B, y dos A o dos B! Si nadie vota, gana la A.", "emocion"),
  ],
+ "ep14": [
+  ("¡Ganaron 1B y 2B!", "¡Ganaron uno B y dos B!", "emocion"),
+  ("Mateo entregó solo seis pedidos, pero perfectos: cuarenta y cinco mil pesos.", "Mateo entregó solo seis pedidos, pero perfectos: ¡cuarenta y cinco mil pesos!", "alegre"),
+  ("Y una clienta le dejó cinco estrellas.", "¡Y una clienta le dejó cinco estrellas!", "calido"),
+  ("Además, le pagó veinte mil a Vale, que embaló cajas como un rayo.", "Además, le pagó veinte mil a Vale... ¡que embaló cajas como un rayo!", "alegre"),
+  ("Ahora el barrio confía más en La Espiga.", None, "calido"),
+  ("Domingo. Feria libre.", "Domingo... feria libre.", "serio"),
+  ("Mateo arma su puesto junto a don Chelo, el panadero más famoso de la feria.", "Mateo arma su puesto junto a don Chelo... el panadero más famoso de la feria.", "misterio"),
+  ("Don Chelo lo mira de arriba abajo: «¿Y tú quién eres?».", "Don Chelo lo mira de arriba abajo... ¿Y tú quién eres?", "frio"),
+  ("Primera decisión: ¿cómo trata a don Chelo?", None, "emocion"),
+  ("1A: bajar los precios para competir. Vende más, pero pierde confianza.", "Uno A: bajar los precios para competir. Vende más... pero pierde confianza.", "nervioso"),
+  ("1B: proponerle vender juntos. Gana menos, pero suma un aliado.", "Uno B: proponerle vender juntos. Gana menos... pero suma un aliado.", "calido"),
+  ("Segunda decisión: son las dos de la tarde.", "Segunda decisión... son las dos de la tarde.", "misterio"),
+  ("2A: cerrar y descansar. 2B: quedarse hasta las ocho por cincuenta mil más.", "Dos A: cerrar y descansar. Dos B: quedarse hasta las ocho... ¡por cincuenta mil más!", "nervioso"),
+  ("Comenta 1A o 1B, y 2A o 2B. Si nadie vota, gana la A.", "¡Comenta uno A o uno B, y dos A o dos B! Si nadie vota, gana la A.", "emocion"),
+ ],
 }
 
 k = Kokoro(f"{KOK}/kokoro-v1.0.onnx", f"{KOK}/voices-v1.0.bin")
