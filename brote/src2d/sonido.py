@@ -552,6 +552,85 @@ elif EP == "ep14":
     sparkle(at("comenta") + 0.1, 84, 4, 0.22)
     for k, n in (("1a", 1), ("1b", 2), ("2a", 1), ("2b", 2)): place(fx, pop(0.2), at(k, n) + 0.05)
 
+elif EP == "ep15":
+    rng = S.rng
+
+    def tick(g=0.18):
+        n = int(0.05 * SR); t = np.arange(n) / SR
+        return (np.sin(2 * np.pi * 2400 * t) * np.exp(-t * 120) * g).astype(np.float32)
+
+    def slap(g=0.8):
+        n = int(0.3 * SR); t = np.arange(n) / SR
+        x = S.bp(rng.normal(0, 1, n), 400, 5000) * np.exp(-t * 30) * 1.2 + np.sin(2 * np.pi * 70 * t) * np.exp(-t * 14)
+        return (x * g).astype(np.float32)
+
+    def ding(g=0.35, f=2093):
+        n = int(1.2 * SR); t = np.arange(n) / SR
+        return ((np.sin(2 * np.pi * f * t) + 0.5 * np.sin(2 * np.pi * 2 * f * t)) * np.exp(-t * 4) * g).astype(np.float32)
+
+    def whoosh(d=0.45, g=0.18):
+        n = int(d * SR); t = np.arange(n) / SR
+        e = np.sin(np.pi * t / d) ** 2
+        return (S.bp(rng.normal(0, 1, n), 600, 5000) * e * g).astype(np.float32)
+
+    def riser(d, g=0.12):
+        n = int(d * SR); t = np.arange(n) / SR
+        f = 200 + 600 * (t / d) ** 2
+        return ((np.sin(2 * np.pi * np.cumsum(f) / SR) * 0.4 + S.bp(rng.normal(0, 1, n), 2000, 8000) * 0.6) * (t / d) ** 2 * g).astype(np.float32)
+
+    def pop(g=0.25):
+        n = int(0.12 * SR); t = np.arange(n) / SR
+        return (np.sin(2 * np.pi * (900 - 2400 * t) * t) * np.exp(-t * 30) * g).astype(np.float32)
+
+    def ring(d=0.9, g=0.16):
+        n = int(d * SR); t = np.arange(n) / SR
+        x = (np.sin(2 * np.pi * 1320 * t) + np.sin(2 * np.pi * 1660 * t)) * (np.sin(2 * np.pi * 22 * t) > 0)
+        return (x * np.minimum(1, (d - t) / 0.05) * g).astype(np.float32)
+
+    def notif_snd(g=0.22):
+        a_ = ding(g, 1568)[: int(0.3 * SR)]; b_ = ding(g, 2093)
+        return np.concatenate([a_, b_]).astype(np.float32)
+
+    def sparkle(t0, base=84, n=4, g=0.16):
+        for k in range(n): place(mus, piano(midi(base + (0, 4, 7, 12)[k % 4]), 1.6, g), t0 + k * 0.09, pan=(-0.4 + 0.25 * k))
+
+    # resultado del voto
+    place(fx, slap(0.7), 0.1); place(fx, slap(0.6), 0.45); sparkle(0.2, 84, 4, 0.22)
+    groove(0.0, at("pero don chelo"), TRIUMPH, 1.4, 0.22, padv=0.12, bright=2400)
+    # vendió todo
+    place(fx, murmur(at("pero don chelo") - at("mateo bajó"), 0.06), at("mateo bajó"))
+    for k in range(5): place(fx, coins(0.18), at("sesenta mil") + 0.3 + k * 0.4)
+    place(fx, slap(0.5), at("mateo bajó") + 2.65)
+    # don Chelo enojado
+    place(mus, pad([midi(m) for m in (38, 44, 50)], at("a las dos") - at("pero don chelo") + 0.3, 0.2, 0.5, 0.18, 600), at("pero don chelo"))
+    place(fx, thump(60, 0.5, 0.6), at("se enojó")); place(mus, piano(midi(40), 2.0, 0.3), at("se enojó"))
+    # descanso
+    for k, m in enumerate((72, 67, 64, 67, 72)): place(mus, piano(midi(m), 2.4, 0.15), at("a las dos") + 0.2 + k * 0.55)
+    place(mus, pad([midi(m) for m in (48, 55, 60, 64)], at("lunes") - at("a las dos"), 0.5, 0.4, 0.1, 1000), at("a las dos"))
+    # lunes: toc toc
+    for k, dt in enumerate((0.0, 0.3)): place(fx, thump(120, 0.12, 0.55), at("golpea") + dt); place(fx, slap(0.25), at("golpea") + dt)
+    place(mus, pad([midi(m) for m in (38, 45, 50, 53)], at("primera decisión") - at("lunes") + 0.3, 0.3, 0.6, 0.18, 700), at("lunes"))
+    # Barros: golpe dramático
+    place(fx, slap(0.8), at("barros") - 0.05); place(fx, thump(45, 0.9, 1.0), at("barros") - 0.05)
+    place(mus, piano(midi(38), 3.0, 0.35), at("barros")); place(mus, piano(midi(37), 3.0, 0.3), at("barros") + 0.3)
+    place(fx, slap(0.5), at("setecientos")); place(fx, thump(55, 0.6, 0.7), at("setecientos"))
+    # barra de progreso
+    for tt in np.arange(at("y mateo tiene") + 0.4, at("y mateo tiene") + 1.6, 0.06): place(fx, tick(0.07), tt)
+    place(mus, piano(midi(45), 2.5, 0.28), at("doscientos")); place(mus, piano(midi(44), 2.5, 0.25), at("doscientos") + 0.4)
+    # decisiones
+    for (ta, tb, ka, kb) in ((at("primera decisión"), at("segunda decisión"), at("1a", 1), at("1b")), (at("2a", 1), at("comenta"), at("2a", 1), at("2b"))):
+        place(fx, whoosh(0.5, 0.25), ta - 0.1); place(fx, riser(0.6, 0.1), ta - 0.6)
+        groove(ta, tb, TENSE, 1.6, 0.2, padv=0.12, bright=1800)
+        for tt in np.arange(ta + 0.3, tb - 0.1, 0.5): place(fx, tick(0.12 + 0.1 * (tt - ta) / (tb - ta)), tt)
+        for kk in (ka, kb): place(fx, pop(0.28), kk + 0.05); place(fx, whoosh(0.35, 0.14), kk - 0.1)
+    # giro
+    place(mus, pad([midi(m) for m in (45, 52, 57, 60)], at("2a", 1) - at("segunda decisión") + 0.3, 0.2, 0.5, 0.15, 900), at("segunda decisión"))
+    for k in range(3): place(fx, pop(0.15), at("segunda decisión") + 0.3 + k * 0.5)
+    # llamada a votar
+    groove(at("comenta"), DUR - 0.4, TRIUMPH, 1.4, 0.24, padv=0.13, bright=2600)
+    sparkle(at("comenta") + 0.1, 84, 4, 0.22)
+    for k, n in (("1a", 2), ("1b", 1), ("2a", 2), ("2b", 1)): place(fx, pop(0.2), at(k, n) + 0.05)
+
 mus = reverb(mus, 2.4, 0.3); fx = reverb(fx, 1.2, 0.18)
 w = wave.open(f"/tmp/claude-0/brote/k_{EP}/voz.wav"); v = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768
 v = np.pad(v[:NA], (0, max(0, NA - len(v))))

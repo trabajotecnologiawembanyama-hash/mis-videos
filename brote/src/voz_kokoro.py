@@ -234,6 +234,22 @@ GUION = {
   ("2A: cerrar y descansar. 2B: quedarse hasta las ocho por cincuenta mil más.", "Dos A: cerrar y descansar. Dos B: quedarse hasta las ocho... ¡por cincuenta mil más!", "nervioso"),
   ("Comenta 1A o 1B, y 2A o 2B. Si nadie vota, gana la A.", "¡Comenta uno A o uno B, y dos A o dos B! Si nadie vota, gana la A.", "emocion"),
  ],
+ "ep15": [
+  ("¡Ganaron 1A y 2A!", "¡Ganaron uno A y dos A!", "emocion"),
+  ("Mateo bajó los precios y vendió todo: sesenta mil pesos.", "Mateo bajó los precios... ¡y vendió todo! Sesenta mil pesos.", "alegre"),
+  ("Pero don Chelo se enojó, y algunos vecinos también.", "Pero don Chelo se enojó... y algunos vecinos también.", "nervioso"),
+  ("A las dos cerró y descansó en una banca de la plaza.", "A las dos cerró... y descansó en una banca de la plaza.", "calido"),
+  ("Lunes. Alguien golpea la puerta.", "Lunes... alguien golpea la puerta.", "misterio"),
+  ("Es el señor Barros.", "Es... el señor Barros.", "impacto"),
+  ("«El día diez quiero ver la mitad: setecientos cincuenta mil pesos».", "El día diez quiero ver la mitad... ¡setecientos cincuenta mil pesos!", "frio"),
+  ("Y Mateo tiene doscientos cincuenta y cinco mil.", "Y Mateo tiene... doscientos cincuenta y cinco mil.", "triste"),
+  ("Primera decisión: ¿qué le dice Mateo?", None, "emocion"),
+  ("1A: pedir una rebaja. La meta baja a un millón cuatrocientos mil, pero pierde confianza.", "Uno A: pedir una rebaja. La meta baja a un millón cuatrocientos mil... pero pierde confianza.", "nervioso"),
+  ("1B: prometer que cumplirá, sin rebaja. Gana confianza.", "Uno B: prometer que cumplirá, sin rebaja. ¡Gana confianza!", "decidido"),
+  ("Segunda decisión: ¿cómo vender más hoy?", None, "misterio"),
+  ("2A: un cartel nuevo en la entrada. 2B: una oferta 2x1, solo por hoy.", "Dos A: un cartel nuevo en la entrada. Dos B: ¡una oferta dos por uno, solo por hoy!", "alegre"),
+  ("Comenta 1A o 1B, y 2A o 2B. Si nadie vota, gana la A.", "¡Comenta uno A o uno B, y dos A o dos B! Si nadie vota, gana la A.", "emocion"),
+ ],
 }
 
 k = Kokoro(f"{KOK}/kokoro-v1.0.onnx", f"{KOK}/voices-v1.0.bin")
