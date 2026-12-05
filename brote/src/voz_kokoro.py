@@ -250,6 +250,23 @@ GUION = {
   ("2A: un cartel nuevo en la entrada. 2B: una oferta 2x1, solo por hoy.", "Dos A: un cartel nuevo en la entrada. Dos B: ¡una oferta dos por uno, solo por hoy!", "alegre"),
   ("Comenta 1A o 1B, y 2A o 2B. Si nadie vota, gana la A.", "¡Comenta uno A o uno B, y dos A o dos B! Si nadie vota, gana la A.", "emocion"),
  ],
+ "ep16": [
+  ("¡Ganaron 1A y 2B!", "¡Ganaron uno A y dos B!", "emocion"),
+  ("Mateo pidió una rebaja, y el señor Barros aceptó: la meta baja a un millón cuatrocientos mil.", "Mateo pidió una rebaja... y el señor Barros aceptó: la meta baja a un millón cuatrocientos mil.", "nervioso"),
+  ("Pero no le gustó nada.", "Pero no le gustó nada.", "frio"),
+  ("Luego, el 2x1: fila hasta la esquina, y setenta mil pesos.", "Luego, el dos por uno: ¡fila hasta la esquina! Y setenta mil pesos.", "alegre"),
+  ("Y ahora todos preguntan: «¿Mañana también?».", "Y ahora todos preguntan... ¿mañana también?", "nervioso"),
+  ("La confianza quedó en uno.", "La confianza... quedó en uno.", "triste"),
+  ("Martes. Entra la directora del colegio.", "Martes... entra la directora del colegio.", "misterio"),
+  ("«Necesito trescientos panes para el acto del viernes».", "Necesito trescientos panes... ¡para el acto del viernes!", "impacto"),
+  ("La abuela Rosa abre los ojos como platos.", "La abuela Rosa abre los ojos... ¡como platos!", "alegre"),
+  ("Primera decisión: ¿cómo acepta el pedido?", None, "emocion"),
+  ("1A: aceptar los trescientos. Ciento veinte mil, pero agota a Mateo.", "Uno A: aceptar los trescientos. ¡Ciento veinte mil! Pero agota a Mateo.", "nervioso"),
+  ("1B: pedir la mitad como adelanto. Sesenta mil hoy, y gana confianza.", "Uno B: pedir la mitad como adelanto. Sesenta mil hoy... y gana confianza.", "calido"),
+  ("Segunda decisión: ¿con qué harina?", "Segunda decisión... ¿con qué harina?", "misterio"),
+  ("2A: harina barata, ahorra treinta mil. 2B: harina buena, gana confianza.", "Dos A: harina barata, ahorra treinta mil. Dos B: harina buena... ¡gana confianza!", "decidido"),
+  ("Comenta 1A o 1B, y 2A o 2B. Si nadie vota, gana la A.", "¡Comenta uno A o uno B, y dos A o dos B! Si nadie vota, gana la A.", "emocion"),
+ ],
 }
 
 k = Kokoro(f"{KOK}/kokoro-v1.0.onnx", f"{KOK}/voices-v1.0.bin")
